@@ -11,6 +11,7 @@ function App() {
   const handleChangeText = (e) => {
     setText(e.target.value);
   };
+  
 
   const addTodo = () => {
     if (!text.trim()) {
