@@ -1,0 +1,46 @@
+.list {
+  margin-top: 20px;
+  list-style: none;
+    display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 2px solid black;
+  padding: 10px 20px;
+  border-radius: 20px;
+  transition: all 0.5s;
+  color: red;
+  font-weight: bold;
+  font-size: 22px;
+  font-style: italic;
+}
+
+.checked {
+    background-color: green;
+    color:white;
+}
+
+.checked .closeButton {
+  border: none;
+}
+
+.checked .closeButton:hover {
+  border: none;
+  color: red
+}
+
+
+.closeButton {
+  padding: 5px 10px;
+  border-radius: 10px;
+  border: 4px solid black;
+  background-color: transparent;
+  transition: all 0.5s;
+  font-size: 20px;
+  color: red;
+  font-weight: bold;
+}
+
+.closeButton:hover {
+  border: 4px solid red;
+  color: black;
+}
