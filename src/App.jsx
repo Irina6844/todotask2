@@ -13,6 +13,8 @@ function App() {
   };
   
 
+
+  
   const addTodo = () => {
     if (!text.trim()) {
       setError("Դաշտը չի կարող դատարկ լինել")
